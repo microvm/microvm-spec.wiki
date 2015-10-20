@@ -1,34 +1,3 @@
-================
-Mu Specification
-================
+Moved to the regular Git repository: https://github.com/microvm/microvm-spec/
 
-This document aims to provide a detailed description of Mu, a micro virtual
-machine, including its architecture, instruction set and type system.
-
-Main specification:
-
-- `Overview <overview>`__
-- `Intermediate Representation <uvm-ir>`__
-- `Intermediate Representation (Binary Form) <uvm-ir-binary>`__
-- `Type System <type-system>`__
-- `Instruction Set <instruction-set>`__
-- `Common Instructions <common-insts>`__
-- `Client Interface <uvm-client-interface>`__
-- `Threads and Stacks <threads-stacks>`__
-- `Memory and Garbage Collection <uvm-memory>`__
-- `Memory Model <memory-model>`__
-- `Native Interface <native-interface>`__
-- `Heap Allocation and Initialisation Language (HAIL) <hail>`__
-- `Portability and Implementation Advices <portability>`__
-
-Platform-specific parts: These extends the main specification. The main
-specification considers these parts as implementation-specific.
-
-- `AMD64 Unix Native Interface <native-interface-x64-unix>`__
-
-Old documents:
-
-- `Client Interface (old) <uvm-client-interface-old>`__
-
-
-.. vim: tw=80
+You can still directly edit the pages on the web.
